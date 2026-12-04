@@ -127,6 +127,22 @@ nav .btn{padding:10px 18px;font-size:15px;border-radius:11px}
 .prod .btn{width:100%;padding:13px 18px;font-size:16px}
 @media (max-width:760px){.combo{grid-template-columns:1fr;padding:22px;gap:20px}.combo img{max-width:320px}}
 
+/* sob medida */
+.custom{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px;align-items:center;background:var(--soft);border-radius:28px;padding:52px}
+.custom h2 span{color:var(--acc)}
+.custom .lead{color:#3f4a5a;margin-bottom:28px}
+.csteps{list-style:none;display:grid;gap:16px;margin-bottom:32px;counter-reset:c}
+.csteps li{display:flex;gap:14px;align-items:flex-start;counter-increment:c}
+.csteps li::before{content:counter(c);flex:none;width:34px;height:34px;border-radius:10px;background:var(--acc);color:#fff;font:700 17px "Inter Tight";display:grid;place-items:center}
+.csteps b{display:block}
+.csteps span{color:var(--muted);font-size:15px}
+.ideas{background:#fff;border-radius:22px;padding:28px;box-shadow:0 24px 48px -28px rgba(4,120,87,.4)}
+.ideas p{font:600 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.ideas ul{list-style:none;display:grid;gap:14px}
+.ideas li{display:flex;gap:12px;align-items:center;font-weight:500}
+.ideas li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
+@media (max-width:860px){.custom{grid-template-columns:1fr;padding:28px 22px;gap:28px}}
+
 /* faq */
 .faq{max-width:800px;margin-top:36px}
 details{border-bottom:1px solid var(--line)}
@@ -348,6 +364,35 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
+<section id="sob-medida">
+  <div class="wrap">
+    <div class="custom reveal">
+      <div>
+        <p class="eyebrow">Planilhas sob medida</p>
+        <h2>Precisa de uma planilha <span>só sua</span>?</h2>
+        <p class="lead">Criamos planilhas personalizadas para o seu negócio, com o seu jeito de trabalhar, as suas categorias e um dashboard com os números que importam para você.</p>
+        <ol class="csteps">
+          <li><div><b>Conte o que você precisa</b><span>Pelo WhatsApp, em poucas mensagens. Se já usa uma planilha, pode mandar.</span></div></li>
+          <li><div><b>Receba o orçamento</b><span>Preço e prazo antes de começar, sem compromisso.</span></div></li>
+          <li><div><b>Use a sua planilha</b><span>Funciona no Excel e no Google Planilhas, com dashboard e guia de uso.</span></div></li>
+        </ol>
+        <div class="cta-row"><a class="btn" id="wa-custom" href="https://wa.me/5511945644436" target="_blank" rel="noopener">Pedir orçamento no WhatsApp<svg><use href="#arrow"/></svg></a><span class="cta-note">Orçamento sem compromisso</span></div>
+      </div>
+      <div class="ideas">
+        <p>Exemplos do que dá para fazer</p>
+        <ul>
+          <li>Clientes, agenda e retornos</li>
+          <li>Comissão de vendedores</li>
+          <li>Custos de obra ou de projeto</li>
+          <li>Pedidos e entregas</li>
+          <li>Metas e indicadores do mês</li>
+          <li>Adaptar uma planilha deste site ao seu negócio</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="faq">
   <div class="wrap">
     <p class="eyebrow">Perguntas frequentes</p>
@@ -359,6 +404,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <details><summary>Qual versão do Excel preciso?</summary><p>Excel 2010 ou mais recente, no Windows ou no Mac, ou o Excel do Microsoft 365.</p></details>
       <details><summary>Serve para o ano que vem?</summary><p>Sim. Salve uma cópia, apague os lançamentos, troque o ano e informe o novo saldo inicial.</p></details>
       <details><summary>Como recebo a planilha?</summary><p>O acesso é liberado logo após a confirmação do pagamento, no e-mail cadastrado na compra e na área de membros da Kiwify.</p></details>
+      <details><summary>Vocês fazem planilha personalizada?</summary><p>Sim. Conte pelo WhatsApp o que você precisa e enviamos um orçamento sem compromisso, com preço e prazo, antes de começar.</p></details>
       <details><summary>E se eu tiver dúvida?</summary><p>Fale com a gente pelo WhatsApp ou pelo e-mail no rodapé desta página.</p></details>
     </div>
   </div>
@@ -395,6 +441,7 @@ const CONFIG = {
 /* ================================================================ */
 const msg = encodeURIComponent('Olá! Quero saber mais sobre a planilha Fluxo de Caixa MEI.');
 document.getElementById('wa').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + msg;
+document.getElementById('wa-custom').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent('Olá! Quero um orçamento de planilha personalizada para o meu negócio.');
 document.getElementById('mail').href = 'mailto:' + CONFIG.email;
 document.getElementById('mail').textContent = CONFIG.email;
 document.getElementById('ano').textContent = new Date().getFullYear();
