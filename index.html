@@ -110,6 +110,23 @@ nav .btn{padding:10px 18px;font-size:15px;border-radius:11px}
 .guar svg{flex:none;width:40px;height:40px}
 .guar b{color:var(--ink)}
 
+/* catálogo */
+.combo{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:36px;align-items:center;margin-top:40px;background:#fff;border:2px solid var(--acc);border-radius:24px;padding:30px;box-shadow:0 30px 60px -30px rgba(4,120,87,.35)}
+.combo img,.prod img{border-radius:14px;border:1px solid var(--line);width:100%;height:auto;aspect-ratio:1}
+.combo .price{font-size:56px;margin:4px 0}
+.combo .old{color:var(--muted);font-size:15px}
+.combo .old s{color:var(--muted)}
+.combo .list{margin:16px 0 22px}
+.prods{display:grid;gap:18px;margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.prod{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.prod h3{margin-top:18px}
+.prod p{color:var(--muted);font-size:15px;flex:1}
+.prod .pp{display:flex;align-items:baseline;gap:8px;margin:16px 0 14px}
+.prod .pp b{font:800 30px "Inter Tight";letter-spacing:-.03em}
+.prod .pp span{color:var(--muted);font-size:14px}
+.prod .btn{width:100%;padding:13px 18px;font-size:16px}
+@media (max-width:760px){.combo{grid-template-columns:1fr;padding:22px;gap:20px}.combo img{max-width:320px}}
+
 /* faq */
 .faq{max-width:800px;margin-top:36px}
 details{border-bottom:1px solid var(--line)}
@@ -282,7 +299,56 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
-<section class="alt" id="faq">
+<section class="alt" id="catalogo">
+  <div class="wrap">
+    <p class="eyebrow">Catálogo You in Control</p>
+    <h2 class="reveal">Outras planilhas para o seu negócio.</h2>
+    <p class="lead">Cada uma resolve uma parte da rotina do MEI. Todas com dashboard, exemplo preenchido, guia de uso e garantia de 7 dias.</p>
+
+    <div class="combo reveal">
+      <img loading="lazy" src="capa-combo.jpg" width="640" height="640" alt="Combo MEI completo com as 4 planilhas">
+      <div>
+        <span class="tag">Mais vantajoso</span>
+        <h3 style="font-size:26px">Combo MEI completo · 4 planilhas</h3>
+        <div class="price"><small>R$</small>67</div>
+        <p class="old">Separadas: <s>R$ 118</s> · em até 12x no cartão · Pix e boleto</p>
+        <ul class="list">
+          <li>Fluxo de Caixa MEI</li>
+          <li>Precificação MEI</li>
+          <li>Estoque e Vendas MEI</li>
+          <li>Orçamentos e Recibos MEI</li>
+        </ul>
+        <a class="btn" href="https://pay.kiwify.com.br/L9zbdxd" rel="noopener">Quero as 4 planilhas<svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="prods">
+      <div class="prod reveal">
+        <img loading="lazy" src="capa-prec.jpg" width="640" height="640" alt="Planilha Precificação MEI">
+        <h3>Precificação MEI</h3>
+        <p>Preço sugerido para cada produto ou serviço, lucro e margem real do preço atual, taxas por canal de venda e quanto precisa vender no mês para empatar.</p>
+        <div class="pp"><b>R$ 27</b><span>ou até 6x</span></div>
+        <a class="btn" href="https://pay.kiwify.com.br/HfLs6vt" rel="noopener">Comprar Precificação</a>
+      </div>
+      <div class="prod reveal">
+        <img loading="lazy" src="capa-est.jpg" width="640" height="640" alt="Planilha Estoque e Vendas MEI">
+        <h3>Estoque e Vendas MEI</h3>
+        <p>Estoque atualizado a cada entrada e venda, alerta do que precisa repor, mais vendidos do mês, faturamento e lucro bruto.</p>
+        <div class="pp"><b>R$ 27</b><span>ou até 6x</span></div>
+        <a class="btn" href="https://pay.kiwify.com.br/f0RBaAV" rel="noopener">Comprar Estoque e Vendas</a>
+      </div>
+      <div class="prod reveal">
+        <img loading="lazy" src="capa-orc.jpg" width="640" height="640" alt="Planilha Orçamentos e Recibos MEI">
+        <h3>Orçamentos e Recibos MEI</h3>
+        <p>Orçamento pronto para salvar em PDF, catálogo de serviços, acompanhamento de quem aprovou e recibo automático.</p>
+        <div class="pp"><b>R$ 27</b><span>ou até 6x</span></div>
+        <a class="btn" href="https://pay.kiwify.com.br/3c9fvTi" rel="noopener">Comprar Orçamentos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
   <div class="wrap">
     <p class="eyebrow">Perguntas frequentes</p>
     <h2 class="reveal">Dúvidas comuns</h2>
@@ -298,7 +364,7 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
-<section class="final">
+<section class="final alt">
   <div class="wrap">
     <h2 class="reveal">Pare de adivinhar. Veja os números.</h2>
     <p class="lead reveal">Planilha Fluxo de Caixa MEI por R$ 37 no lançamento, com garantia de 7 dias.</p>
