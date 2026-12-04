@@ -170,6 +170,19 @@ footer{border-top:1px solid var(--line);padding:36px 0;font-size:14px;color:var(
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
 footer a{text-decoration:none}footer a:hover{color:var(--acc)}
 .mobile-cta{display:none}
+footer .contacts a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:999px;color:var(--ink);font-weight:600}
+footer .contacts a:hover{border-color:var(--acc);color:var(--acc)}
+
+/* contato flutuante */
+.contact-fab{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.contact-fab a{position:relative;display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 16px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;box-shadow:0 14px 30px -12px rgba(15,23,42,.4);transition:transform .2s,background .2s}
+.contact-fab a:hover{transform:translateY(-2px)}
+.contact-fab svg{width:22px;height:22px;flex:none;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cf-wa{background:var(--acc);color:#fff}
+.cf-wa:hover{background:var(--acc-d)}
+.cf-wa svg{stroke:#fff}
+.cf-ig{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.cf-ig svg{stroke:var(--acc)}
 
 html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 html.js .reveal.in{opacity:1;transform:none}
@@ -184,6 +197,9 @@ html.js .reveal.in{opacity:1;transform:none}
   .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;transform:translateY(120%);transition:transform .3s}
   .mobile-cta.show{transform:none}
   .mobile-cta .btn{width:100%}
+  .contact-fab{right:14px;bottom:86px}
+  .contact-fab a{width:52px;padding:0;justify-content:center}
+  .contact-fab a span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   footer{padding-bottom:96px}
   .win{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .win .bar{position:sticky;left:0}
@@ -450,7 +466,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <footer>
   <div class="wrap">
     <a class="brand" href="#topo"><svg><use href="#logo"/></svg><b style="font-weight:700">You <span>in</span> Control</b></a>
-    <div style="display:flex;flex-wrap:wrap;gap:20px">
+    <div class="contacts" style="display:flex;flex-wrap:wrap;gap:10px">
       <a href="https://www.instagram.com/youincontrol.br/" target="_blank" rel="noopener">Instagram @youincontrol.br</a>
       <a id="wa" href="https://wa.me/5511945644436" target="_blank" rel="noopener">WhatsApp</a>
       <a id="mail" href="mailto:planilhasedashs@gmail.com">planilhasedashs@gmail.com</a>
@@ -458,6 +474,11 @@ html.js .reveal.in{opacity:1;transform:none}
     <span>© <span id="ano">2026</span> You in Control. Esta planilha não substitui um contador.</span>
   </div>
 </footer>
+
+<aside class="contact-fab" aria-label="Fale com a gente">
+  <a class="cf-ig" href="https://www.instagram.com/youincontrol.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><span>Instagram</span></a>
+  <a class="cf-wa" id="fab-wa" href="https://wa.me/5511945644436" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-.9-.8.8a4 4 0 0 1-2.2-2.2l.8-.8-.9-1.8L9 9.5z"/></svg><span>WhatsApp</span></a>
+</aside>
 
 <div class="mobile-cta" id="mcta"><a class="btn buy" href="#oferta" data-checkout>Comprar por R$ 37<svg><use href="#arrow"/></svg></a></div>
 
@@ -471,6 +492,7 @@ const CONFIG = {
 /* ================================================================ */
 const msg = encodeURIComponent('Olá! Quero saber mais sobre a planilha Fluxo de Caixa MEI.');
 document.getElementById('wa').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + msg;
+document.getElementById('fab-wa').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent('Olá! Quero saber mais sobre as planilhas da You in Control.');
 document.getElementById('wa-custom').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent('Olá! Quero um orçamento de planilha personalizada para o meu negócio.');
 document.getElementById('mail').href = 'mailto:' + CONFIG.email;
 document.getElementById('mail').textContent = CONFIG.email;
