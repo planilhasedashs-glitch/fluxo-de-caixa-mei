@@ -143,6 +143,17 @@ nav .btn{padding:10px 18px;font-size:15px;border-radius:11px}
 .ideas li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
 @media (max-width:860px){.custom{grid-template-columns:1fr;padding:28px 22px;gap:28px}}
 
+/* instagram */
+.ig-head{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.ig-head .lead{margin:0}
+.ig-head .btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.ig-grid a{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 20px 40px -28px rgba(15,23,42,.3);transition:transform .2s}
+.ig-grid a:hover{transform:translateY(-3px)}
+.ig-grid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.ig-grid span{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--acc-d);font:600 13px Inter;padding:5px 11px;border-radius:999px}
+@media (max-width:640px){.ig-grid{gap:8px;margin-top:26px}.ig-grid a{border-radius:12px}.ig-grid span{display:none}}
+
 /* faq */
 .faq{max-width:800px;margin-top:36px}
 details{border-bottom:1px solid var(--line)}
@@ -393,6 +404,24 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
+<section class="alt" id="instagram">
+  <div class="wrap">
+    <div class="ig-head">
+      <div>
+        <p class="eyebrow">Instagram</p>
+        <h2 class="reveal">Dicas grátis para o seu MEI</h2>
+        <p class="lead reveal">No @youincontrol.br tem post curto e prático sobre caixa, preço e lucro do MEI. Siga para não perder as próximas dicas.</p>
+      </div>
+      <a class="btn ghost" href="https://www.instagram.com/youincontrol.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>Seguir @youincontrol.br</a>
+    </div>
+    <div class="ig-grid">
+      <a class="reveal" href="https://www.instagram.com/youincontrol.br/p/DghwecwFgL0/" target="_blank" rel="noopener"><img loading="lazy" src="ig-1.jpg" width="480" height="600" alt="Post: apresentação da You in Control"><span>Carrossel</span></a>
+      <a class="reveal" href="https://www.instagram.com/youincontrol.br/p/Dgh4CHslkgh/" target="_blank" rel="noopener"><img loading="lazy" src="ig-2.jpg" width="480" height="600" alt="Post: seu MEI deu lucro este mês?"><span>Carrossel</span></a>
+      <a class="reveal" href="https://www.instagram.com/youincontrol.br/reel/DgiGGXgBlPb/" target="_blank" rel="noopener"><img loading="lazy" src="ig-3.jpg" width="480" height="853" alt="Reels: descubra em 10 segundos se seu MEI deu lucro"><span>▶ Reels</span></a>
+    </div>
+  </div>
+</section>
+
 <section id="faq">
   <div class="wrap">
     <p class="eyebrow">Perguntas frequentes</p>
@@ -405,7 +434,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <details><summary>Serve para o ano que vem?</summary><p>Sim. Salve uma cópia, apague os lançamentos, troque o ano e informe o novo saldo inicial.</p></details>
       <details><summary>Como recebo a planilha?</summary><p>O acesso é liberado logo após a confirmação do pagamento, no e-mail cadastrado na compra e na área de membros da Kiwify.</p></details>
       <details><summary>Vocês fazem planilha personalizada?</summary><p>Sim. Conte pelo WhatsApp o que você precisa e enviamos um orçamento sem compromisso, com preço e prazo, antes de começar.</p></details>
-      <details><summary>E se eu tiver dúvida?</summary><p>Fale com a gente pelo WhatsApp ou pelo e-mail no rodapé desta página.</p></details>
+      <details><summary>E se eu tiver dúvida?</summary><p>Fale com a gente pelo WhatsApp, pelo direct do Instagram <a href="https://www.instagram.com/youincontrol.br/" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600">@youincontrol.br</a> ou pelo e-mail no rodapé desta página.</p></details>
     </div>
   </div>
 </section>
@@ -422,6 +451,7 @@ html.js .reveal.in{opacity:1;transform:none}
   <div class="wrap">
     <a class="brand" href="#topo"><svg><use href="#logo"/></svg><b style="font-weight:700">You <span>in</span> Control</b></a>
     <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <a href="https://www.instagram.com/youincontrol.br/" target="_blank" rel="noopener">Instagram @youincontrol.br</a>
       <a id="wa" href="https://wa.me/5511945644436" target="_blank" rel="noopener">WhatsApp</a>
       <a id="mail" href="mailto:planilhasedashs@gmail.com">planilhasedashs@gmail.com</a>
     </div>
